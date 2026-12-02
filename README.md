@@ -1,18 +1,20 @@
 # my portfolio
 
-##About the Project:
+
+
+##**About the Project:**
 
 - It is a Website created with HTML language and Tailwind.
 - A link attached to the website.
 - It can lead you to Hack Club website.
 
 
-##Problems while Creation:
+##**Problems while Creation:**
 
 - The code works just fine, but I got a problem while pushing it to Github.
 - I handled that by updating the previous code and pushed it.
 
-##Screenshot:
+##**Screenshot:**
 
 ![alt text](Screenshot_2-12-2026_201721_.jpeg)
 
