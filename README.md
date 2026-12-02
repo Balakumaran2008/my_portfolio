@@ -1,8 +1,23 @@
 # my portfolio
 
-my personal website, built with html and tailwind.
+##About the Project:
 
-- I am a first year Engineering Student 
-- I am very curious to learn new softwares and technologies
-- This is my first website I ever build
-- In this website I added a image and a Hackclub link
+- It is a Website created with HTML language and Tailwind.
+- A link attached to the website.
+- It can lead you to Hack Club website.
+
+
+##Problems while Creation:
+
+- The code works just fine, but I got a problem while pushing it to Github.
+- I handled that by updating the previous code and pushed it.
+
+##Screenshot:
+
+
+
+## AI Usage:
+
+- I used 0% AI in this project.
+- The Hack Club team guided me throught the project.
+- So there is noe need of AI to me in this project.
