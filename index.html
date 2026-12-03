@@ -1,37 +1,59 @@
 <!DOCTYPE html>
-<html>
-	<head>
-		<title>my_portfolio</title>
-		<script src="https://cdn.tailwindcss.com"></script>
-	</head>
-	<body class="text-center bg-white-400">
-		<h1 class="text-green-700 text-3xl font-bold p-10">my_portfolio</h1>
-		<p>Hi Guys, Welcome to my portfolio. </p>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bala | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
 
-		<p>
-		   Here you can see a basic website which is made of "HTML" programming language.
-		</p>
+<body class="bg-gray-50 text-gray-800">
 
-		<h2 class="font-semibold mt-8">About Me:</h2>
-		<p>
-			I am intersted in exploring new things and randomly searching current world news and events.
-		</p>
+  <!-- Header -->
+  <header class="bg-green-700 text-white text-center py-12">
+    <h1 class="text-4xl font-bold">Hi, I'm Bala 👋</h1>
+    <p class="mt-2 text-green-100">First-year Engineering Student</p>
+  </header>
 
-		<p>
-			By that I find a non-profit organization called "Hack Club" which is a global network of high school coding clubs.
-	    </p>
+  <main class="max-w-2xl mx-auto px-6 py-10 space-y-10">
 
-		<p>
-			I am very interested in joining this club and learning new things about coding and programming.
-		</p>
+    <!-- About -->
+    <section>
+      <h2 class="text-2xl font-semibold mb-3">About Me</h2>
+      <p class="leading-relaxed">
+        I love exploring new things and keeping up with current world events.
+        While browsing, I discovered <strong>Hack Club</strong>, a global
+        network of high school coding clubs. I'm excited to join and use it
+        to level up my coding skills.
+      </p>
+    </section>
 
-		<p>
-			And this platform may help me to boost up my skills.
-		</p>
+    <!-- Hack Club card -->
+    <section class="bg-white rounded-xl shadow-md p-6 text-center">
+      <img src="hackclub.png" alt="Hack Club logo"
+           class="w-40 mx-auto rounded-lg mb-4">
+      <a href="https://hackclub.com" target="_blank" rel="noopener"
+         class="inline-block bg-pink-600 text-white px-5 py-2 rounded-lg
+                hover:bg-pink-700 transition">
+        Visit Hack Club
+      </a>
+    </section>
 
-		<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhabqR7RNj4dko5Q60hVZaoRi9odSGqT3W5gBXTAulIQ&s" alt="Hack Club" class="w-64 rounded-lg shadow-lg mx-auto">
+    <!-- Projects -->
+    <section>
+      <h2 class="text-2xl font-semibold mb-3">Projects</h2>
+      <ul class="list-disc list-inside space-y-1">
+        <li>This portfolio website</li>
+        <li>Add your next project here</li>
+      </ul>
+    </section>
 
-		<a href="https://hackclub.com" class="text-pink-600 underline hover:text-pink-800">Hack Club</a>
+  </main>
 
-	</body>
+  <!-- Footer -->
+  <footer class="text-center text-sm text-gray-500 py-6">
+    © 2026 Bala. Built with HTML &amp; Tailwind CSS.
+  </footer>
+
+</body>
 </html>
