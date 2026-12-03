@@ -22,7 +22,7 @@
 
 - I used 0% AI in this project.
 - The Hack Club team guided me throught the project.
-- So there is noe need of AI to me in this project.
+- So there is no need of AI to me in this project.
 
 ## **Link of Website:**
 
