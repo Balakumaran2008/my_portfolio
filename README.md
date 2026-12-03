@@ -16,13 +16,13 @@
 
 ## **Screenshot:**
 
-![alt text](Screenshot_2-12-2026_201721_.jpeg)
+![alt text](Screenshot_3-12-2026_20924_.jpeg)
 
 ## AI Usage:
 
-- I used 0% AI in this project.
-- The Hack Club team guided me throught the project.
-- So there is no need of AI to me in this project.
+- I used AI to upgrade the script in this project.
+- Also the Hack Club team guided me throught the project.
+- I used Claude in this project.
 
 ## **Link of Website:**
 
